@@ -5097,11 +5097,13 @@
       "source": "IO Interactive / Gematsu"
     },
     {
-      "date": "2026-12-04",
+      "date": null,
       "title": "Acts of Blood (PC)",
       "type": "정식출시",
-      "url": "https://www.gematsu.com/2026/10/acts-of-blood-launches-december-4-for-pc-in-2027-for-ps5-and-xbox-series",
-      "source": "Eksil Team / Big Fan Games / Gematsu"
+      "url": "https://www.gematsu.com/2026/11/acts-of-blood-for-pc-delayed-to-spring-2027",
+      "source": "종전 2026년 12월 4일 계획 취소 / Eksil Team 11월 23일 발표로 2027년 봄 연기·정확한 새 날짜 미정; previousDate에 종전 공지 보존",
+      "previousDate": "2026-12-04",
+      "status": "delayed"
     },
     {
       "date": "2026-10-15",
@@ -5893,9 +5895,115 @@
       "type": "정식출시",
       "url": "https://www.gamemeca.com/view.php?gid=1783778",
       "source": "Netflix 11월 18일 발표 / 2026년 iOS·Android, 선브레이크 미확인"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "The Regreening (PC Steam)",
+      "type": "정식출시",
+      "url": "https://store.steampowered.com/app/3419080/The_Regreening/",
+      "source": "공식 Steam·Gematsu 11월 23일 개발사 발표 / 2026년 12월 7일"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "승리의 여신: 니케 레이드 러시",
+      "type": "업데이트",
+      "url": "https://www.gamemeca.com/view.php?gid=1784026",
+      "source": "Shift Up 2026년 11월 23일 개발자 노트 보도 / 12월 31일~2027년 1월 27일 예정"
+    },
+    {
+      "date": "2027-01-20",
+      "title": "보이드 다이버: 이스케이프 프롬 디 어비스 (Steam)",
+      "type": "정식출시",
+      "url": "https://www.khgames.co.kr/news/articleView.html?idxno=310634",
+      "source": "네모 스튜디오 2026년 11월 23일 공식 발표 / 경향게임스"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Escape the Baby Alarm (개발사 공식 출시 예정일)",
+      "type": "정식출시",
+      "url": "https://steamcommunity.com/games/3723710/announcements/detail/699903960312447711",
+      "source": "개발사 10월 8일 공식 공지에 2026년 11월 24일 명시 / 인벤 대조·해외 상점 23일 표기, 확인 시점 미개방"
     }
   ],
   "entries": [
+    {
+      "date": "2026-11-24",
+      "lede": "미국 모바일 소비 감소 추정과 GTA 6 출시가 겹쳤지만 계절성·직접 결제 이동을 함께 봐야 한다는 분석이 나왔고, 중동 개발 지원과 인디 방송·아케이드 복구 소식도 이어졌다. 생태 복원 신작과 보이드 다이버·니케 신규 레이드 일정을 정리하며, Acts of Blood의 종전 출시 계획 취소와 새 날짜 미정을 구분했다.",
+      "industry": [
+        {
+          "title": "미국 모바일 소비, GTA 6 출시일 연중 최저 추정…인과관계는 미확인",
+          "url": "https://www.pocketgamer.biz/us-mobile-game-spending-plummets-to-lowest-of-the-year-on-gta-6-launch-day/",
+          "source": "PocketGamer.biz / AppMagic 추정·계절성·직접 결제 한계",
+          "articleDate": "2026-11-23",
+          "blurb": "AppMagic 추정을 인용한 23일 보도에 따르면 11월 19일 미국 모바일 게임 소비는 2,840만 달러로 연중 최저였고, 이날 종료된 7일간 순매출 지표는 전주 대비 2.7%·전년 대비 19.5% 감소했다. GTA 6 출시와 시점이 겹치지만 지난해 비슷한 날짜에도 저점이 있었고 App Store·Google Play 밖 직접 결제로 이동한 퍼블리셔 매출은 같은 방식으로 잡히지 않는다고 기사도 짚었다. 유통·마케팅 담당자가 경쟁 대작의 영향을 점검할 관측값이지만, 모바일 전체 지출이나 광고 매출의 감소를 확정하거나 GTA 6가 하락을 일으켰다고 단정할 근거는 아니다."
+        },
+        {
+          "title": "Exel by Merak 3기, MENA 게임 스타트업 21팀 배출…최대 30만 달러 지원",
+          "url": "https://www.pocketgamer.biz/21-mena-startups-graduate-from-the-third-exel-by-merak-accelerator-cohort/",
+          "source": "PocketGamer.biz / Exel by Merak 11월 23일 Demo Day",
+          "articleDate": "2026-11-23",
+          "blurb": "사우디 기반 Exel by Merak은 23일 Demo Day에서 MENA 게임 스타트업 21팀의 3기 과정을 마무리했고, 각 팀에 최대 30만 달러 자금과 멘토링·글로벌 네트워크 접근을 제공한다고 발표했다. 8,000만 달러 규모 Merak 게임 펀드가 뒷받침하며 이번에는 6월 가상 부트캠프의 60팀 중 21팀을 선정해, 1기 17팀·2기 19팀보다 규모를 늘렸다. 지역 창작팀이 투자자·퍼블리셔에게 시연할 경로가 확장됐지만 최대 지원액을 모든 팀의 확정 수령액으로 계산하지 않았고, 2027년 상반기 예정인 4기의 정확한 모집·개시일은 아직 미공개다."
+        },
+        {
+          "title": "INDIE Live Expo, 12월 1일 100개 이상 작품 소식…개별 출시와 구분",
+          "url": "https://www.gematsu.com/2026/11/indie-live-expo-december-1-2026-to-feature-more-than-100-games",
+          "source": "Gematsu / Ryu’s officer 방송 구성 발표",
+          "articleDate": "2026-11-23",
+          "blurb": "주최사 Ryu’s officer는 23일 발표에서 2026년 12월 1일 INDIE Live Expo에 최초 공개·업데이트·뉴스를 포함해 100개 이상의 인디 게임 소식을 담겠다고 밝혔다. Yoshida Shuhei·Toyama Keiichiro 등 시상 구간 발표자와 함께 Dressmaker·Ember & Blade·Holstin 등 선정작 콘텐츠를 예고해, 소규모 개발사가 연말에 글로벌 이용자에게 노출될 접점을 마련한다. 방송 참가와 발표는 유통 성과나 투자 계약을 보장하지 않으며, 12월 1일을 소개되는 모든 작품의 출시일로 등록하거나 세계 최초 공개 건수만 100개라고 해석하지 않았다."
+        },
+        {
+          "title": "세가 ALL.Net·Aime 순차 복구…개인정보 피해는 초기 조사상 미확인",
+          "url": "https://www.gamemeca.com/view.php?gid=1783979",
+          "source": "게임메카 / Sega Fave 단계별 복구 안내",
+          "articleDate": "2026-11-23",
+          "blurb": "세가의 아케이드 네트워크 ALL.Net·Aime는 11월 1일 외부 부정 접근 인지 뒤 중단됐으며, 15일 일부 시험 운용에 이어 21일부터 츄니즘·마이마이 디럭스 등 주요 기종의 카드 플레이를 순차 재개했다고 23일 보도가 전했다. 회사는 초기 조사에서 고객·거래처 개인정보 유출과 별도 결제 서버 피해를 확인하지 못했다고 밝혔지만 전체 원인 조사와 완전 정상화는 계속 진행 중이다. 매장 운영과 카드 연동 이용자의 장기 중단 부담을 줄이는 진전이지만 모든 점포·타이틀이 동시에 복구됐거나 정보 피해 가능성이 최종적으로 배제됐다고 설명하지 않았다."
+        },
+        {
+          "title": "넷마블, 2027년 신작 13종 계획…7종 PC·콘솔 지원으로 플랫폼 확대",
+          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=310633",
+          "source": "경향게임스 / 넷마블 3분기 실적발표 파이프라인 정리",
+          "articleDate": "2026-11-23",
+          "blurb": "넷마블은 3분기 실적발표에서 기존 공개작 6종과 신규 프로젝트 7종을 합친 2027년 핵심 라인업 13종을 제시했다고 23일 보도가 정리했다. 이 중 7종이 PC 또는 콘솔을 지원하고 이블베인·윌더링스·바벨 프로토콜·프로젝트 C 등 4종은 모바일을 제외한 PC·콘솔 작품이며, 나 혼자만 레벨업: 카르마 등은 모바일·PC를 함께 겨냥한다. 제작·유통 역량과 시장 접근을 넓히는 계획이지만 모든 작품의 정확한 출시일·매출 목표가 확정된 것은 아니며, IP 활용과 플랫폼 다변화가 곧바로 비용 절감·이익 증가를 달성했다는 의미로 쓰지 않았다."
+        }
+      ],
+      "games": [
+        {
+          "title": "The Regreening, 12월 7일 PC 출시…식물·물길·동물 서식지 복원",
+          "url": "https://www.gematsu.com/2026/11/the-regreening-launches-december-7",
+          "source": "Gematsu / Positive Impact Games·ByteRockers’ Games·공식 Steam 대조",
+          "articleDate": "2026-11-23",
+          "blurb": "Positive Impact Games와 ByteRockers’ Games는 생태 복원 어드벤처 The Regreening을 2026년 12월 7일 PC Steam에 출시한다고 23일 발표했다. 훼손된 풍경에 식물을 심고 물길·야생동물 서식지를 되살리며, 버려진 물건을 도구·장식으로 재활용하고 자연 정령을 도와 새 능력을 얻는 구조다. 시간 압박 없이 자신이 만든 환경의 변화를 관찰하려는 이용자에게 선택지를 제공하며 한국어 지원도 상점에서 확인했지만, 데모 공개와 정식 출시를 구분하고 생태 복원 설정을 실제 환경 교육 효과로 일반화하지 않았다."
+        },
+        {
+          "title": "Acts of Blood PC판, 12월 4일 계획 취소…2027년 봄으로 연기",
+          "url": "https://www.gematsu.com/2026/11/acts-of-blood-for-pc-delayed-to-spring-2027",
+          "source": "Gematsu / Eksil Team 연기 발표·공식 Steam 게임 소개",
+          "articleDate": "2026-11-23",
+          "blurb": "Big Fan Games·Eksil Team은 3인칭 격투 액션 Acts of Blood의 PC Steam·Microsoft Store 출시를 기존 2026년 12월 4일에서 2027년 봄으로 연기한다고 23일 발표했다. Hendra가 인도네시아 Bandapa에서 가족의 죽음에 얽힌 복수를 추적하며 타격·막기·반격과 주변 사물·무기를 엮는 작품으로, 개발팀은 이용자·테스터·내부 피드백에서 더 개선할 문제를 확인했다고 설명했다. PS5·Xbox Series도 2027년 예정이지만 봄의 정확한 날짜는 미정이므로 임의 날짜를 만들지 않았으며, 상점에 남아 있는 12월 표기보다 새 연기 공지를 우선했다."
+        },
+        {
+          "title": "니케 레이드 러시, 12월 31일 시작 예고…유니온 상위 15명 기록 합산",
+          "url": "https://www.gamemeca.com/view.php?gid=1784026",
+          "source": "게임메카 / Shift Up 유형석 11월 23일 개발자 노트",
+          "articleDate": "2026-11-23",
+          "blurb": "Shift Up의 PC·모바일 수집형 슈팅 RPG 승리의 여신: 니케는 23일 개발자 노트에서 연 1회 보스 콘텐츠 레이드 러시를 2026년 12월 31일부터 2027년 1월 27일까지 진행할 계획이라고 밝혔다. 개인은 속성 코드별 최고 점수 5개를 합산해 성장 재화·칭호를 얻고, 유니온은 선택한 보스 1종에서 상위 15명의 기록을 합산하며 출석 보상은 공략 점수와 별도로 제공한다. 모든 구성원의 반복 도전 부담을 줄이려는 구조지만 해당 기간 기존 솔로·유니온 레이드는 쉬고 마지막 주 경쟁 집중은 준비 방향이므로, 현재 서비스 중이거나 참여만으로 순위 보상이 확정된 것으로 설명하지 않았다."
+        },
+        {
+          "title": "보이드 다이버, 2027년 1월 20일 Steam 정식 출시…CBT 의견 반영 예고",
+          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=310634",
+          "source": "경향게임스 / 네모 스튜디오 공식 11월 23일 방송·Steam 공지 보도",
+          "articleDate": "2026-11-23",
+          "blurb": "로드컴플릿 산하 네모 스튜디오는 23일 보이드 다이버: 이스케이프 프롬 디 어비스의 Steam 정식 출시일을 2027년 1월 20일로 공개했다. 이상 현상에 잠식된 도시를 탐험하는 2.5D 픽셀 익스트랙션 액션 RPG로, 정식판에는 CBT 챕터 3에 이은 챕터 4·5와 다이버 2명·개인 이야기·고유 무기를 추가할 예정이다. 개발팀은 다이버 성능·구간 난도·게임패드 조작 개선을 예고해 테스트 이용자의 다음 판단 근거를 제공했지만, 피드백 반영과 한국어 지원 안내를 현재 라이브 밸런스 검증이나 발표된 모든 기능의 구현 완료로 보지 않았다."
+        },
+        {
+          "title": "Mark of the Deep 모바일 이식…조작 재설계·DLC 포함, 플랫폼 간 진척 이전 불가",
+          "url": "https://store.epicgames.com/news/mark-of-the-deep-phone-port-release-date",
+          "source": "Epic Games Store / Mad Mimic 개발자 인터뷰",
+          "articleDate": "2026-11-23",
+          "blurb": "Mad Mimic의 해적 액션 어드벤처 Mark of the Deep은 이동·공격·회피와 갈고리 탐험을 결합하며, 23일 Epic Games Store 인터뷰는 이번 주 Android·iOS 이식에 본편과 The Cursed Trials DLC를 포함한다고 소개했다. 모바일은 주요 조작 버튼의 크기·위치를 조절하고 컨트롤러를 지원하며, 일부 퍼즐 시간과 전투 구성을 손보고 보스 체력 표시도 추가해 터치 환경에 맞췄다. 휴대 플레이의 선택지는 늘지만 PC·모바일·콘솔의 세이브와 진척은 이전되지 않으며, 기사에 정확한 모바일 출시 연월일이 없어 별도 출시 일정은 만들지 않았다."
+        }
+      ]
+    },
     {
       "date": "2026-11-23",
       "lede": "지스타 2026이 약 20만 관람객 집계와 함께 폐막했고, 해외에서는 모바일 게임사 감원·투자와 Ubisoft 실적·AI 조직 개편 소식이 이어졌다. GTA 6의 초기 판매와 이용 통계를 범위별로 구분해 살펴보고, 엔드필드 업데이트·모바일 이식·공포 신작 일정과 출시 후 GTA 6 구조 분석을 정리했다.",
