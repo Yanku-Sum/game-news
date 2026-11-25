@@ -5923,9 +5923,122 @@
       "type": "정식출시",
       "url": "https://steamcommunity.com/games/3723710/announcements/detail/699903960312447711",
       "source": "개발사 10월 8일 공식 공지에 2026년 11월 24일 명시 / 인벤 대조·해외 상점 23일 표기, 확인 시점 미개방"
+    },
+    {
+      "date": "2027-01-28",
+      "title": "인왕 3 Complete Edition (PS5·Xbox Series X|S·Steam)",
+      "type": "정식출시",
+      "url": "https://teamninja-studio.com/nioh3/us/ce/",
+      "source": "Team NINJA 공식 완전판 안내 / Xbox Wire 11월 24일 발표 대조"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "인왕 3 DLC 제2탄 'Bloody Insurrection' (PS5·PC)",
+      "type": "업데이트",
+      "url": "https://teamninja-studio.com/nioh3/us/dlc/",
+      "source": "Team NINJA 공식 DLC 안내 / 2026년 12월 17일 명시"
+    },
+    {
+      "date": "2027-10-28",
+      "title": "Showa American Story (PS5·PC Steam)",
+      "type": "정식출시",
+      "url": "https://www.gematsu.com/2026/11/showa-american-story-delayed-to-october-28-2027",
+      "source": "Gematsu / NEKCOM 11월 24일 발표 전문·종전 2026년 계획 연기, Steam은 2027년 표기"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "귀혼키우기 (Android·iOS·원스토어)",
+      "type": "정식출시",
+      "url": "https://www.gamemeca.com/view.php?gid=1784077",
+      "source": "게임메카 / 엠게임 2026년 11월 24일 오후 1시 출시 발표"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "리니지 클래식 시즌 2·일본 프리오픈",
+      "type": "업데이트·오픈",
+      "url": "https://www.gamemeca.com/view.php?gid=1784098",
+      "source": "엔씨 11월 24일 간담회 / 게임메카·경향게임스 교차 확인; 국가대항전·토너먼트는 별도 후속 계획"
     }
   ],
   "entries": [
+    {
+      "date": "2026-11-25",
+      "lede": "퍼블리셔 인수와 신생 개발사 투자가 이어지는 가운데, 네오위즈는 판타지 4X 전략 게임 계약으로 포트폴리오를 넓혔다. 인왕 3의 Xbox 진출과 귀혼키우기 출시, 리니지 클래식의 일본 서비스 계획을 정리하고 GTA 6의 PS5 이용 지표를 판매량과 구분해 살폈다.",
+      "industry": [
+        {
+          "title": "Plug In Digital, Twin Sails 인수…유통·퍼블리싱 조직 결합",
+          "url": "https://www.pocketgamer.biz/plug-in-digital-acquires-twin-sails-interactive/",
+          "source": "PocketGamer.biz / 인수 발표·거래금액 미공개",
+          "articleDate": "2026-11-24",
+          "blurb": "Plug In Digital은 퍼블리셔 Twin Sails Interactive를 인수했으며, 종전 Twin Sails 대표 Nicolas Godement가 그룹 CEO를, Plug In Digital 창업자 Francis Ingrand가 회장을 맡는다고 24일 발표했다. 거래금액은 공개하지 않았고, 글로벌 유통망·사업개발 역량에 퍼블리싱 운영을 결합해 개발사의 판매와 IP 장기 운영을 지원한다는 방향을 제시했다. 인디 개발사에는 마케팅·포팅·다중 플랫폼 유통을 함께 협의할 창구가 커지는 변화지만, 발표에 없는 고용 조정이나 개별 개발사의 매출 개선을 확정된 결과로 볼 수는 없다."
+        },
+        {
+          "title": "사우디 NJD Games, 110만 달러 투자 유치…지역 자동차 문화의 해외 확장",
+          "url": "https://www.pocketgamer.biz/saudi-mobile-studio-njd-games-secures-11m-investment/",
+          "source": "PocketGamer.biz / Mirac Capital·Impact46 투자 발표",
+          "articleDate": "2026-11-24",
+          "blurb": "사우디 모바일 개발사 NJD Games는 Mirac Capital과 Impact46이 주도한 110만 달러 투자를 유치했다고 24일 보도가 전했다. KOH를 개발한 회사는 자사 게임들의 누적 다운로드 800만 회 이상과 월간 이용자 20만 명 이상을 제시하며, 사우디·걸프 지역의 자동차 문화를 글로벌 이용자에게 전달하는 레이싱 프랜차이즈를 추진한다. 지역 취향을 출발점으로 신작 제작과 해외 유통을 확대할 자금이 마련됐지만, 다운로드를 유료 구매나 매출로 환산할 수 없고 공개된 수치만으로 수익성·투자 회수 성과는 판단하기 어렵다."
+        },
+        {
+          "title": "네오위즈, Winterkeep 신작 퍼블리싱 계약…판타지 4X 전략 IP 확보",
+          "url": "https://www.gematsu.com/2026/11/neowiz-signs-publishing-partnership-with-winterkeep-interactive-for-fantasy-4x-strategy-game",
+          "source": "Gematsu / NEOWIZ·Winterkeep Interactive 발표",
+          "articleDate": "2026-11-24",
+          "blurb": "네오위즈는 스웨덴 Winterkeep Interactive와 새로운 프리미엄 판타지 4X 전략 게임의 퍼블리싱 파트너십을 체결했다고 24일 발표했다. Winterkeep은 Stellaris·Crusader Kings II·Europa Universalis IV 등에 참여한 Paradox 출신 개발진으로 구성됐으며, 네오위즈는 PC·콘솔에서 다양한 경험을 제공하려는 포트폴리오 확대의 투자라고 설명했다. 장기 전략 게임 개발 경험과 글로벌 퍼블리싱 지원을 연결하는 계약이지만, 개별 지원 플랫폼·출시일·계약 규모는 아직 공개되지 않아 신작의 유통 범위나 제작 완료 시점을 확정할 수 없다."
+        },
+        {
+          "title": "디스코드 자동 클립 사전 제공…니트로·Windows PC 앱부터 적용",
+          "url": "https://www.gamemeca.com/view.php?gid=1784086",
+          "source": "게임메카 / Discord 11월 23일 현지 발표",
+          "articleDate": "2026-11-24",
+          "blurb": "디스코드는 11월 23일 현지 발표로 음성 채팅의 웃음·고함 등을 감지해 게임 영상을 남기는 자동 클립 기능을 도입하고, Windows PC 앱의 니트로 가입자에게 사전 이용을 제공했다. PC에서 작동하는 모델이 최근 60초 영상·음성을 임시 저장하며, 리그 오브 레전드·도타 2·카운터 스트라이크 2·로켓 리그에서는 처치·득점 등 게임 사건도 감지한다고 24일 보도가 설명했다. 구독의 공유·창작 편의를 높이는 기능으로 이용자는 다른 사람의 클립에 자기 음성이 포함될지를 설정할 수 있지만, 무료 이용자 전체나 모든 플랫폼에 같은 기능이 제공된다는 뜻은 아니다."
+        },
+        {
+          "title": "엔씨 CBO, 리니지 클래식 정액제 유지 방침…2030 비중 30% 제시",
+          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=310676",
+          "source": "경향게임스 / 11월 24일 이성구 CBO 인터뷰·회사 설명",
+          "articleDate": "2026-11-24",
+          "blurb": "엔씨 이성구 CBO는 24일 리니지 클래식 간담회에서 20~30대 이용자 비중이 30%에 달한다고 밝히고, 시즌 2에서도 정액제와 기존 부가 상품 기조를 유지하겠다고 설명했다. 엔씨 매출에서 차지하는 비중은 정확한 자료를 지참하지 않았다며 약 30%라고 답했으므로, 이를 별도 검증한 확정 실적 수치로 쓰지는 않았다. 밸런스를 크게 바꾸는 상품과 과거 이용자가 싫어했던 요소를 피하겠다는 방침은 복귀·신규 이용자의 지출 예측에 중요하며, 향후 상품 구성과 실제 이용자 반응이 이 방침을 따르는지 확인할 필요가 있다."
+        }
+      ],
+      "games": [
+        {
+          "title": "인왕 3, 2027년 1월 28일 Xbox 진출…본편·DLC 2종 완전판도 출시",
+          "url": "https://news.xbox.com/en-us/2026/11/24/nioh-3-xbox-series-debut/",
+          "source": "Xbox Wire / Koei Tecmo 공식 발표·Team NINJA DLC 안내 대조",
+          "articleDate": "2026-11-24",
+          "blurb": "Team NINJA와 Koei Tecmo는 사무라이·닌자 전투를 전환하며 요괴와 싸우고 장비를 수집하는 액션 RPG 인왕 3를 2027년 1월 28일 Xbox Series X|S에 출시한다고 공식 발표했다. 본편과 Hell Rising·Bloody Insurrection을 묶은 Complete Edition도 같은 날 나오며, 공식 DLC 안내에서 PS5·PC의 두 번째 확장 Bloody Insurrection은 2026년 12월 17일로 확인했다. Xbox 이용자는 시리즈 경험 없이 시간 여행 이야기에 진입할 수 있고 기존 이용자는 확장·완전판의 중복 구매 여부를 비교할 수 있지만, 추가 콘텐츠 일부에는 본편 진행 조건이 있다."
+        },
+        {
+          "title": "쇼와 아메리칸 스토리, 2027년 10월 28일로 연기…핵심 콘텐츠 완성 발표",
+          "url": "https://www.gematsu.com/2026/11/showa-american-story-delayed-to-october-28-2027",
+          "source": "Gematsu / NEKCOM Games 발표 전문·공식 Steam 소개 대조",
+          "articleDate": "2026-11-24",
+          "blurb": "NEKCOM Games와 4Divinity는 쇼와 아메리칸 스토리의 종전 2026년 출시 계획을 2027년 10월 28일로 변경했으며, PS5와 PC Steam으로 선보인다고 24일 발표했다. 일본 문화가 퍼진 가상의 미국에서 되살아난 소녀 Choko가 좀비·생존자를 만나며 근접 무기와 총기를 조합하는 액션 RPG로, RV를 거점으로 퀘스트·일상 활동을 통해 능력을 키우는 구조다. 개발사는 핵심 콘텐츠를 완성해 다듬기와 최적화에 집중한다고 밝혔으므로 이용자는 새 일정을 기준으로 기다릴 수 있지만, Steam 상점의 연도 표기만으로 정확한 날짜를 재확인한 것은 아니며 날짜 근거는 발표 전문이다."
+        },
+        {
+          "title": "귀혼키우기, 11월 24일 모바일 출시…태화노군의 기억·무공 회복 여정",
+          "url": "https://www.gamemeca.com/view.php?gid=1784077",
+          "source": "게임메카 / 엠게임 11월 24일 출시 발표",
+          "articleDate": "2026-11-24",
+          "blurb": "엠게임은 자체 개발한 무협 방치형 RPG 귀혼키우기를 2026년 11월 24일 오후 1시 구글 플레이·애플 앱스토어·원스토어에 정식 출시했다. 온라인 귀혼의 세계관과 무공을 바탕으로 태화노군이 잃어버린 기억과 힘을 되찾으며, 이용자는 스테이지를 공략하고 캐릭터·동료를 성장시키는 간편한 반복 플레이를 즐긴다. 사전예약 100만 명 돌파를 알리고 계정당 한 번 쓸 수 있는 출시·감사 쿠폰을 제공해 초기 육성을 돕지만, 사전예약 수를 실제 접속자나 장기 흥행 성과로 해석할 수는 없다."
+        },
+        {
+          "title": "리니지 클래식, 12월 2일 시즌 2·일본 서비스…국가대항전은 단계적 계획",
+          "url": "https://www.gamemeca.com/view.php?gid=1784098",
+          "source": "게임메카 / 엔씨 시즌 2 간담회·경향게임스 인터뷰 대조",
+          "articleDate": "2026-11-24",
+          "blurb": "엔씨는 PC 온라인 MMORPG 리니지 클래식의 시즌 2 업데이트와 일본 서비스 개시를 2026년 12월 2일로 제시했으며, 24일 간담회 인터뷰에서는 일본의 시작을 프리오픈으로 설명했다. 한국·대만과 같은 글로벌 원빌드를 사용해 일본에도 시즌 2 콘텐츠와 신규 클래스를 포함하며, 사냥·성장과 이용자 대결을 이어갈 서버 침공전도 시즌 2에 준비한다. 한국·대만·일본 국가대항전은 일본 이용자의 성장 상태를 고려해 단계적으로 열고 리니지 토너먼트는 내년 초를 목표로 하므로, 두 콘텐츠가 모두 12월 2일 즉시 열린다고 받아들이면 안 된다."
+        },
+        {
+          "title": "GTA 6 PS5 고유 이용자 3,900만 명 초과…SIE의 출시 나흘 집계",
+          "url": "https://blog.playstation.com/2026/11/23/thank-you-for-making-grand-theft-auto-vi-the-biggest-launch-in-playstation-history/",
+          "source": "PlayStation Blog / SIE 11월 19~22일 내부 데이터",
+          "articleDate": "2026-11-23",
+          "blurb": "SIE는 23일 공식 블로그에서 Rockstar Games의 오픈월드 액션 GTA 6를 PS5에서 경험한 고유 이용자가 3,900만 명을 넘었다고 발표했으며, 집계 범위는 2026년 11월 19~22일이다. Jason·Lucia의 이야기와 Leonida 탐험에 누적 6억 8,300만 시간을 사용했고 이용자당 평균 17.4시간을 기록했다는 회사 수치로, 출시 직후의 몰입과 플랫폼 내 관심 규모를 보여준다. PS5 이용자가 플레이 시간을 비교할 참고 자료지만 판매 장수·Xbox를 포함한 전 세계 이용자·장기 유지율과는 다른 지표이므로, 현재의 화제성만으로 장기 흥행을 확정하지 않았다."
+        }
+      ]
+    },
     {
       "date": "2026-11-24",
       "lede": "미국 모바일 소비 감소 추정과 GTA 6 출시가 겹쳤지만 계절성·직접 결제 이동을 함께 봐야 한다는 분석이 나왔고, 중동 개발 지원과 인디 방송·아케이드 복구 소식도 이어졌다. 생태 복원 신작과 보이드 다이버·니케 신규 레이드 일정을 정리하며, Acts of Blood의 종전 출시 계획 취소와 새 날짜 미정을 구분했다.",
