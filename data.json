@@ -6131,9 +6131,115 @@
       "type": "업데이트",
       "url": "https://news.xbox.com/en-us/2026/11/26/hitman-bawma-elusive-target/",
       "source": "IO Interactive / Xbox Wire 2026년 11월 26일 공식 안내; 기간 종료 후 보유 조건별 접근 구분"
+    },
+    {
+      "date": "2027-03-04",
+      "title": "Kirby and the World Beyond (Switch 2)",
+      "type": "정식출시",
+      "url": "https://www.nintendo.com/us/store/products/kirby-and-the-world-beyond-switch-2/",
+      "source": "Nintendo 공식 미국 상점 / Gematsu 2026년 12월 1일 발표 대조"
+    },
+    {
+      "date": "2027-04-22",
+      "title": "Lufia I & II: The Sinistrals Saga (PS5·Switch 2·Switch·PC)",
+      "type": "정식출시",
+      "url": "https://www.gematsu.com/2026/12/lufia-i-ii-the-sinistrals-saga-launches-april-22-2027",
+      "source": "Clear River Games·TAITO 2026년 12월 1일 발표 / Steam은 2027년 표기"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Book Nook (PC Steam, 한국 시각)",
+      "type": "정식출시",
+      "url": "https://www.gamemeca.com/view.php?gid=1784598",
+      "source": "Malapata Studio 발표 / 한국 시각 2026년 12월 2일 오전 6시; 해외 Steam 12월 1일 표기"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Helldivers 2 Essential Warbond: Helldrivers",
+      "type": "업데이트",
+      "url": "https://blog.playstation.com/2026/12/01/helldivers-2-announces-new-essential-warbond-helldrivers-out-dec-8/",
+      "source": "Arrowhead / PlayStation Blog 2026년 12월 1일 공식 발표; 본편·700 SC·진행 조건 필요"
     }
   ],
   "entries": [
+    {
+      "date": "2026-12-02",
+      "lede": "모바일 광고망의 외부 개방과 창작 플랫폼의 수익 배분 조건, 넥슨 IP 이용 범위 확대가 제작·유통 선택지를 넓혔다. 커비·루피아의 새 출시일과 헬다이버즈 2의 소형 워본드를 정리하고, 북 누크의 한국 시각 출시와 인슈라오디드의 이용자 성과·개발 계획을 구분해 살폈다.",
+      "industry": [
+        {
+          "title": "Voodoo 산하 Helix 광고망 외부 개방…350개 이상 게임·데이터 분리 운영",
+          "url": "https://www.pocketgamer.biz/helix-opens-ad-network-to-mobile-game-publishers-after-three-years-at-voodoo/",
+          "source": "PocketGamer.biz / Helix 12월 1일 서비스 개방 발표",
+          "articleDate": "2026-12-01",
+          "blurb": "Voodoo 산하 Helix는 3년간 모회사 포트폴리오에서 운영한 모바일 광고 네트워크를 모든 게임 퍼블리셔에 개방했다고 1일 발표했다. AppLovin MAX·Unity LevelPlay를 통해 이용할 수 있고 350개 이상 게임이 연결돼 있으며, Voodoo도 같은 경쟁 규칙을 적용받고 파트너 데이터는 스튜디오와 분리된 환경에 보관한다고 설명했다. 광고 수익화 담당자에게 입찰 수요의 선택지가 늘어나는 변화지만, 이용자당 일일 수익 최대 15% 증가 주장은 회사가 제시한 효과로 각 게임에서 동일하게 재현되는 보장 수치가 아니다."
+        },
+        {
+          "title": "The Sandbox Studio 출시…연말 한시 수익 배분과 이후 조건 구분",
+          "url": "https://www.pocketgamer.biz/the-sandbox-studio-launches-as-ai-native-multiplayer-game-creation-platform/",
+          "source": "PocketGamer.biz / Animoca Brands 플랫폼 출시 발표",
+          "articleDate": "2026-12-01",
+          "blurb": "Animoca Brands는 멀티플레이·호스팅·수익화·배급 기반을 제공하는 The Sandbox Studio를 1일 출시했고, 4개월 테스트에 100명 이상 창작자가 참여해 만든 게임 120개 이상을 공개했다. 웹 브라우저·Telegram 미니앱에 링크로 배포하며 2026년 12월 31일까지는 결제 처리 수수료를 뺀 게임 수익 전액을 창작자가 받고, 이후에는 인게임 구매 70%·공식 마켓 외형 판매 50%로 달라진다고 안내했다. 소규모 팀의 출시 기반을 묶어 제공하지만 AI 제작 지원이나 앱마켓 심사 생략을 품질·이용자 확보·지속 수입의 보장으로 해석할 수는 없다."
+        },
+        {
+          "title": "블리자드, 구작 전담 팀 구성…기존 프랜차이즈 유지·발전 조직 신설",
+          "url": "https://www.gamedeveloper.com/production/blizzard-establishes-a-team-dedicated-to-managing-older-titles",
+          "source": "Game Developer / Holly Longdale 공식 블로그 설명 인용",
+          "articleDate": "2026-12-01",
+          "blurb": "블리자드는 Holly Longdale의 Franchise Development & Strategic Ventures 조직 안에 레거시 게임 유지·관리를 전담할 팀을 구성한다고 1일 보도가 전했다. 공식 설명은 초기 Warcraft·StarCraft·Diablo와 Heroes of the Storm 등을 언급하고, 기존 개발팀 및 외부와 협력해 이미 형성된 세계관을 더 많은 이용자에게 확장하는 방향을 제시했다. 구작 이용자가 운영 지속성과 개선 창구를 기대할 조직 변화지만, 인원·예산·개별 게임의 업데이트 날짜나 모든 구작의 리메이크가 확정된 것은 아니다."
+        },
+        {
+          "title": "Yager 도산 예비 공고 보도…지원 프로젝트·고용의 후속 상태는 미확정",
+          "url": "https://www.gamedeveloper.com/business/german-studio-yager-files-for-bankruptcy-after-a-quarter-century",
+          "source": "Game Developer / 11월 30일 보도·공고 인용 링크 대조",
+          "articleDate": "2026-11-30",
+          "blurb": "Game Developer는 30일 Yager Development가 베를린 법원에 도산 관련 예비 공고를 제출했다고 보도하고, GamesIndustry.biz가 발견한 공고를 자체 확인했다고 설명했다. 1999년 설립돼 2021년부터 Tencent가 과반 지분을 가진 스튜디오로, Spec Ops: The Line과 Dune: Awakening 등의 제작 이력이 있으며 연결된 공고 요약도 예비 절차 단계라고 구분한다. 공동 개발·유지 계약과 직원 고용의 연속성을 살펴야 할 사안이지만 청산 완료나 전원 해고·모든 프로젝트 취소까지 확정된 것으로 쓰지 않았고, 후속 회사 설명과 절차 결과는 미확인이다."
+        },
+        {
+          "title": "넥슨 리플레이 랩 트랙 베타…국내 성인 창작자에게 붐힐 IP 활용 허용",
+          "url": "https://www.khgames.co.kr/news/articleView.html?idxno=310879",
+          "source": "경향게임스 / 넥슨 11월 30일 홈페이지·프로그램 개편 발표",
+          "articleDate": "2026-11-30",
+          "blurb": "넥슨은 11월 30일 리플레이 홈페이지를 개편하고 국내 거주 만 19세 이상 창작자가 12월 23일까지 신청하는 랩 트랙 베타를 시작한다고 밝혔다. 다오·배찌의 붐힐 세계관과 크레이지아케이드·버블파이터·에어라이더의 IP·아트 리소스를 활용할 수 있으며, 게임 누적 매출 1억 원까지는 IP 사용료를 받지 않고 웹툰·웹소설은 로열티를 부과하지 않는다고 안내했다. 별도 기획서 심사 없이 신청하는 경로가 생겨 개인 제작자의 접근성이 높아지지만 모든 넥슨 IP의 무조건 개방이나 매출 기준을 넘은 뒤까지 사용료가 없는 제도로 일반화하지 않았다."
+        }
+      ],
+      "games": [
+        {
+          "title": "커비 월드 비욘드, 2027년 3월 4일 Switch 2 출시…카피 능력을 이동·탐험에 활용",
+          "url": "https://www.gematsu.com/2026/12/kirby-and-the-world-beyond-launches-march-4-2027",
+          "source": "Gematsu / Nintendo 발표·공식 미국 상점 날짜 대조",
+          "articleDate": "2026-12-01",
+          "blurb": "Nintendo는 3D 액션 탐험 신작 Kirby and the World Beyond를 2027년 3월 4일 Switch 2에 출시한다고 1일 발표했고 공식 상점에도 같은 날짜를 기재했다. 적의 능력을 복사해 검을 나무에 꽂고 오르거나 커터로 이동하며, Star Energy로 능력을 변형해 거대한 장벽을 돌파하고 팝스타의 에너지 도둑과 수수께끼를 추적한다. 전투 도구를 이동 수단으로 쓰는 탐험이 핵심 선택지이며, 미국 실물판은 게임 키 카드로 안내돼 구입자는 다운로드 조건을 확인할 필요가 있지만 이 발표만으로 한국 판매 가격까지 확정하지 않았다."
+        },
+        {
+          "title": "루피아 1·2 합본, 2027년 4월 22일…인카운터·경험치·저장 편의 개선",
+          "url": "https://www.gematsu.com/2026/12/lufia-i-ii-the-sinistrals-saga-launches-april-22-2027",
+          "source": "Gematsu / Clear River Games·TAITO 발표·Steam 소개 대조",
+          "articleDate": "2026-12-01",
+          "blurb": "Clear River Games와 TAITO는 Lufia I & II: The Sinistrals Saga를 2027년 4월 22일 PS5·Switch 2·Switch·PC Steam으로 출시한다고 1일 발표했다. 1993년 첫 작품과 1995년 전편 이야기를 묶은 JRPG 합본으로, 던전 도구 퍼즐·턴제 전투와 99층 Ancient Cave를 담고 경험치·골드 부스트, 인카운터 조절, 자유 저장 등 편의를 추가한다. 원작의 반복 전투 부담을 조절해 서사를 따라갈 선택지가 생기며 한국어도 Steam에서 확인했지만, 상점의 현재 날짜 표시는 2027년까지여서 정확한 월일 근거는 별도의 출시 발표다."
+        },
+        {
+          "title": "인슈라오디드 이용자 600만 돌파 발표…무료 모드·유료 외형·확장팩 병행 계획",
+          "url": "https://www.gamemeca.com/view.php?gid=1784590",
+          "source": "게임메카 / Keen Games 12월 1일 로드맵·이용자 발표 보도",
+          "articleDate": "2026-12-02",
+          "blurb": "Keen Games의 생존 액션 RPG Enshrouded는 이용자 600만 명 돌파와 함께 12월 1일 2027년 로드맵을 발표했다고 2일 보도가 전했다. 장막에 덮인 엠버베일에서 최대 16인이 자원 수집·제작·복셀 건축·탐험을 이어가는 작품으로, 상반기 무료 크리에이티브 모드·봄 Xbox Series판·하반기 탈것을 목표로 하고 외형 패키지와 지역 확장팩도 병행한다. 로드맵 공개와 함께 패치·Winter Hearth 외형 묶음이 나와 복귀 선택지를 넓히지만, 누적 이용자를 현재 동시접속이나 판매 장수로 바꾸지 않았고 정확한 날짜가 없는 내년 계획은 일정표에 넣지 않았다."
+        },
+        {
+          "title": "북 누크, 한국 시각 12월 2일 오전 6시 Steam 출시…미니어처 5개와 삶의 기억",
+          "url": "https://www.gamemeca.com/view.php?gid=1784598",
+          "source": "게임메카 / Malapata Studio 발표·Steam·인벤 일정 대조",
+          "articleDate": "2026-12-02",
+          "blurb": "Malapata Studio는 미니어처 조립 퍼즐 Book Nook를 한국 시각 2026년 12월 2일 오전 6시 PC Steam에 출시했다고 발표했으며, 해외 상점의 12월 1일 표기와 시차를 구분했다. 부품을 떼어 끼우고 가구·장식·소품을 배치해 다섯 디오라마를 완성하면 다리오와 엘로라의 어린 시절부터 노년까지 추억이 열리며, 제한 시간 없이 자신의 속도로 조립한다. 한국어·클라우드 저장·무료 데모를 지원해 조용한 퍼즐을 먼저 시험할 수 있지만 Switch판은 날짜가 미정이므로 PC 출시와 함께 열린 것으로 설명하지 않았다."
+        },
+        {
+          "title": "헬다이버즈 2 Helldrivers, 12월 8일…700 SC·2쪽 Essential Warbond 도입",
+          "url": "https://blog.playstation.com/2026/12/01/helldivers-2-announces-new-essential-warbond-helldrivers-out-dec-8/",
+          "source": "PlayStation Blog / Arrowhead 공식 워본드 구성·해금 조건",
+          "articleDate": "2026-12-01",
+          "blurb": "Arrowhead는 협동 슈터 Helldivers 2의 Helldrivers를 2026년 12월 8일 공개하며, 기존 Premium의 3쪽·1,000 Super Credits 대신 2쪽·700 SC로 구성한 Essential Warbond를 처음 선보인다고 안내했다. FRV 차량 화력·화염·보급 지원 부스터와 LAS-22 Shear·BE-3 Hive 등을 포함해 분대의 차량 운용과 장비 선택을 강화하고, 부스터 선택 시 관련 공용 스트라타젬을 분대가 함께 이용한다. 현재는 단발성 기획으로 반응을 보겠다는 방침이며 본편·SC·게임 진행이 해금에 필요하므로 무료 콘텐츠나 모든 향후 워본드의 상시 가격 인하로 해석할 수는 없다."
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "lede": "직접 결제와 창작자 정산이 게임 유통의 새 축으로 커지는 가운데, 마비노기는 세공 도구의 유료 판매를 중단하는 겨울 개편을 예고했다. 템빨의 출시 초반 매출 순위 상승을 새 분석으로 살피고, 실크송 확장·격투 게임 DLC·트릭컬 PC판 등 날짜가 확인된 소식을 정리했다.",
