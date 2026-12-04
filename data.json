@@ -5138,8 +5138,8 @@
       "date": "2026-12-02",
       "title": "Blind Descent",
       "type": "얼리엑세스",
-      "url": "https://www.gematsu.com/2026/10/blind-descent-launches-in-early-access-for-pc-on-december-2",
-      "source": "META Publishing / Gematsu"
+      "url": "https://steamcommunity.com/games/1209970/announcements/detail/676265139769442490",
+      "source": "META Publishing·Pokuch 공식 출시 공지 2026-12-02 14:57 UTC 및 Steam 상점 대조 / 인벤 12월 3일 표기 대신 공식 날짜로 기존 동일 제목 정보 갱신"
     },
     {
       "date": "2026-10-28",
@@ -6220,9 +6220,108 @@
       "type": "업데이트",
       "url": "https://azurpromilia.nexon.com/news/notice/3594432",
       "source": "넥슨 공식 2026년 12월 2일 23:20 패치 / 공식 후속 공지에서 연월일·작업 완료 대조; 명함 촬영 일부 제한 지속"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "FreeStyle Football 2 (PC Steam·PS5·Xbox Series)",
+      "type": "정식출시",
+      "url": "https://steamcommunity.com/games/4004820/announcements/detail/719049336226316872",
+      "source": "JOYCITY 공식 공지: 2026-12-03 10:00 UTC=한국 12월 3일 19:00 / Steam 상점 대조; 국내 12월 4일 기사 발행일과 구분"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Blind Descent HOTFIX 0.1.1.3 (PC)",
+      "type": "업데이트",
+      "url": "https://steamcommunity.com/games/1209970/announcements/detail/676265139769443071",
+      "source": "Pokuch·META Publishing 공식 Steam 공지 2026-12-03 13:07 UTC / 충돌·안정성·진행 차단 수정; 후속 난이도 완화 날짜 미확정"
+    },
+    {
+      "date": "2026-12-11",
+      "title": "EA Sports UFC 6 Pride FC Expansion (PS5)",
+      "type": "업데이트",
+      "url": "https://blog.playstation.com/2026/12/02/ufc-6-pride-fc-expansion-gameplay-details-revealed-out-december-11/",
+      "source": "EA Sports 개발팀 PlayStation Blog 2026년 12월 2일 공식 안내 / 12월 11일 PS5 확장팩; 본편 소유자 체험과 전체 유료 접근 구분"
     }
   ],
   "entries": [
+    {
+      "date": "2026-12-04",
+      "lede": "Playtika의 추가 감원 계획과 Activision QA 단체협약은 AI 도입·인건비 조정이 서로 다른 방식으로 진행되는 현장을 보여준다. 삼성·넥슨의 게임 외부 접점 확대와 장수 퍼즐 매출 추정을 살피고, 프리스타일 풋볼 2·블라인드 디센트의 실제 출시일을 공식 공지로 바로잡아 신작 발표·확장팩 일정과 구분했다.",
+      "industry": [
+        {
+          "title": "Playtika, 인력 15%·약 400명 추가 감원 계획…AI 활용·게임별 실적 편차 설명",
+          "url": "https://www.pocketgamer.biz/playtika-to-lay-off-15-of-employees/",
+          "source": "PocketGamer.biz / CalcalisTech 보도·Playtika 경영진 설명",
+          "articleDate": "2026-12-03",
+          "blurb": "Playtika는 인력 약 15%, 약 400명에 영향을 미칠 추가 감원 계획을 밝혔으며, 3일 보도는 올해 1월 약 500명을 대상으로 발표했던 조정에 이은 두 번째 대규모 감원이라고 전했다. Robert Antokol CEO는 AI 도구·에이전트 활용 확대와 게임 포트폴리오의 고르지 못한 실적에 맞춰 더 작은 자율 팀과 비용 구조로 전환한다는 입장을 설명했다. 이는 경영진이 제시한 결정 배경이며 AI가 해당 인원의 일을 실제로 대체했다는 독립 검증이나 모든 해고 완료를 뜻하지 않아, 고용 영향은 계획 단계의 규모와 회사 설명을 구분해 읽어야 한다."
+        },
+        {
+          "title": "Activision QA 첫 단체협약 비준…260명 이상·3년간 임금·크런치·AI 보호",
+          "url": "https://cwa-union.org/news/releases/activision-quality-assurance-testers-ratify-first-video-game-contract-cwa",
+          "source": "CWA 12월 3일 공식 발표 / Game Developer 보도 대조",
+          "articleDate": "2026-12-03",
+          "blurb": "미국 통신노조 CWA는 Activision Publishing의 QA 노동자들이 2년 넘는 교섭 끝에 첫 단체협약을 비준했다고 3일 발표했다. 3년 계약은 260명 이상을 대상으로 임금 인상, 정당한 사유에 따른 처분 보호와 고충 처리 절차, 의무 크런치 제한, 일방적 AI 도입의 보호 장치 및 감원 시 재고용 권리를 포함하며 노조는 예고됐던 파업을 피했다고 밝혔다. 품질 검증 인력의 근무·도구 도입 조건을 교섭 가능한 규칙으로 만든 사례지만, 발표되지 않은 인상률이나 다른 스튜디오에 대한 자동 적용까지 확대해서 설명하지 않았다."
+        },
+        {
+          "title": "Activision, Methodical Games 합류 발표…차기 Halo 전담 개발사로 지정",
+          "url": "https://blog.activision.com/content/atvi/activision/atvi-touchui/web/en/blog/activision/2026/methodical-games-joins-activision-to-lead-development-of-the-next-halo",
+          "source": "Activision 12월 3일 공식 발표 / Game Developer 인수 보도 대조",
+          "articleDate": "2026-12-03",
+          "blurb": "Activision은 3일 노스캐롤라이나 롤리에 있는 Methodical Games가 자사의 새 스튜디오로 합류해 차기 Halo 게임 개발을 이끈다고 공식 발표했다. Titanfall·Halo·Gears of War·Fortnite 등 제작 경험을 가진 인력을 소개하며 프랜차이즈 전담 조직으로 운영한다고 설명했고, Game Developer는 이를 인수로 보도했으나 거래 가격은 공개되지 않았다. 핵심 IP의 개발 주체를 추가·변경하는 결정이어서 기존 팀과 외부 개발 파트너의 역할에 영향을 줄 수 있지만, 차기작 출시일·플랫폼과 Methodical의 기존 프로젝트 존속 여부는 이번 발표로 확정되지 않았다."
+        },
+        {
+          "title": "삼성·넥슨 PlayConnect 공개…S26 베타 모집·2027년 1분기 국내 서비스 계획",
+          "url": "https://news.samsung.com/kr/%EC%82%BC%EC%84%B1%EC%A0%84%EC%9E%90-%EB%84%A5%EC%8A%A8%EA%B3%BC-%EC%8B%A0%EA%B7%9C-%EA%B2%8C%EC%9E%84-%EC%84%9C%EB%B9%84%EC%8A%A4-%ED%94%8C%EB%A0%88%EC%9D%B4%EC%BB%A4%EB%84%A5%ED%8A%B8-%ED%95%9C",
+          "source": "삼성전자 뉴스룸 12월 3일 공식 안내 / 경향게임스 현장 보도 대조",
+          "articleDate": "2026-12-03",
+          "blurb": "삼성전자와 넥슨은 3일 메시지·연락처·캘린더·나우 브리프·게이밍 허브 등 갤럭시 기본 앱 5개에 게임 계정을 연결하는 PlayConnect를 공개했다. 메이플스토리·마비노기 모바일·아크 레이더스 등 넥슨 게임 6종을 지원하며, 국내 Galaxy S26의 One UI 9.5 베타 신청자를 대상으로 비공개 테스트 참가자를 모집하고 일부 모델의 정식 서비스는 2027년 1분기로 계획했다. 게임 실행 없이 길드 대화·일정·캐릭터 현황을 이어갈 접점이지만, 지금 모든 갤럭시에서 열린 서비스나 휴면 이용자 복귀 효과가 입증된 것으로 설명할 수는 없다."
+        },
+        {
+          "title": "Candy Crush Saga 누적 인앱 구매 150억 달러 추정…광고·전체 매출과 범위 구분",
+          "url": "https://www.pocketgamer.biz/candy-crush-saga-crosses-15bn-in-lifetime-in-app-revenue/",
+          "source": "PocketGamer.biz / Sensor Tower 누적 앱마켓 소비 추정",
+          "articleDate": "2026-12-03",
+          "blurb": "Sensor Tower 추정을 인용한 3일 보도에 따르면 Candy Crush Saga는 2026년 11월 23일 App Store·Google Play의 누적 총 인앱 구매액 150억 달러에 도달했으며 약 14.1년이 걸렸다. 2023년 9월 100억 달러 이후 약 3년 동안 50억 달러가 추가된 것으로 집계돼 장수 퍼즐의 지속적인 유료 수요를 보여주지만, 이는 회사 확정 실적이나 수수료 차감 뒤 순수익이 아니다. 광고 등 다른 수익원은 이 수치의 범위 밖이므로 King이 발표한 더 넓은 전체 매출과 합치거나 비교할 때 기준을 맞춰야 하며, 보도에 나온 미래 달성 예상은 확정 성과로 싣지 않았다."
+        }
+      ],
+      "games": [
+        {
+          "title": "아이언맨, 2027년 출시·시카고 비행 공개…아머 제작과 공중 전투 결합",
+          "url": "https://www.gematsu.com/2026/12/marvels-iron-man-launches-in-2027-debut-trailer",
+          "source": "Gematsu / EA·Motive 12월 3일 발표·첫 본편 영상",
+          "articleDate": "2026-12-03",
+          "blurb": "EA와 Motive는 Marvel’s Iron Man을 2027년 PS5·Xbox Series·PC로 출시한다고 3일 발표하고, 시카고를 비롯한 무대에서 토니 스타크의 초기 활동을 그리는 새 이야기를 공개했다. 연구실에서 아머를 제작·맞춤화하고 탐험과 서사 진행으로 능력·무기를 해금하며, 비행·공중 공격·호버링·회피·근접전을 연결하는 전투를 예고했다. 전날의 기종 발표보다 플레이 방향이 구체화됐지만 실제 플레이 공개 행사는 2027년 1월 20일로 별도 예고됐고, 출시 월일·상품 가격은 미공개여서 일정표에 임의 날짜를 만들지 않았다."
+        },
+        {
+          "title": "쿠로게임즈 Burn Nor Blaze 발표…공격·방어·지원 역할 중심 협력 액션",
+          "url": "https://www.gematsu.com/2026/12/kuro-games-announces-multiplayer-action-game-burn-nor-blaze",
+          "source": "Gematsu / Kuro Games 12월 2일 발표·콘셉트 및 게임플레이 영상",
+          "articleDate": "2026-12-02",
+          "blurb": "명조 개발사 Kuro Games는 자체 멀티플레이 액션 신작 Burn Nor Blaze를 발표하고, 기계와 마법이 섞인 판타지 산업 세계와 Ignitus라는 인물들의 여정을 두 영상으로 소개했다. 공격·방어·지원의 세 역할을 중심으로 적 붙잡기·공격 방해·동료 회복·협동 연계를 수행하며, 각 캐릭터 자체에 폭넓은 기술과 공중 추격·보스 대응을 갖추는 방향이다. 명조의 캐릭터 교대형 모험과 구분되는 팀 역할 분담을 기대할 단서는 있지만 플랫폼·출시일·판매 방식은 아직 발표되지 않아 특정 기기 지원이나 테스트 개시를 확정하지 않았다."
+        },
+        {
+          "title": "프리스타일 풋볼 2 정식 출시…공식 일정은 12월 3일 10:00 UTC",
+          "url": "https://steamcommunity.com/games/4004820/announcements/detail/719049336226316872",
+          "source": "JOYCITY Steam 공식 출시 공지·상점 / 경향게임스 12월 4일 보도 대조",
+          "articleDate": "2026-12-03",
+          "blurb": "WOORE 개발·JOYCITY 유통의 5대5 온라인 축구 FreeStyle Football 2는 공식 Steam 공지에서 2026년 12월 3일 10:00 UTC, 한국 시각 같은 날 오후 7시를 정식 출시로 명시했다. 국내 4일자 기사는 글로벌 서비스 개시와 PS5·Xbox Series·Steam 간 크로스플레이를 전했으며, 포지션별 역할·캐릭터 기술과 짧고 빠른 경기가 핵심인 작품이다. 11월 30일 고급 에디션 사전 플레이와 정식 출시를 구분했고, Steam의 플레이 버튼이 보이지 않으면 클라이언트를 재시작하라는 안내도 있어 구매 후 입장 문제를 확인할 기준이 된다."
+        },
+        {
+          "title": "블라인드 디센트 0.1.1.3 긴급 수정…공식 앞서 해보기 출시는 12월 2일",
+          "url": "https://steamcommunity.com/games/1209970/announcements/detail/676265139769443071",
+          "source": "META Publishing·Pokuch Steam 12월 3일 핫픽스 / 공식 출시 공지·상점·게임메카 대조",
+          "articleDate": "2026-12-03",
+          "blurb": "Pokuch 개발·META Publishing 유통의 PC 생존 어드벤처 Blind Descent는 공식 출시 공지와 Steam 상점 기준 2026년 12월 2일 앞서 해보기를 시작했고, 3일 0.1.1.3 핫픽스를 배포했다. 화성 지하에서 최대 4인이 자원 수집·제작·거점 건설을 하며 장비 또는 신체 변이로 환경에 적응하는 작품으로, 패치는 지역 로딩·저장·협동 참가 중 충돌과 진행 차단 문제를 다룬다. 인벤 캘린더의 3일 표기 대신 공식 날짜를 따랐고, 초반 난이도 완화는 시험 통과 후 적용하겠다는 후속 계획이므로 이미 패치된 기능이나 확정 적용일로 다루지 않았다."
+        },
+        {
+          "title": "UFC 6 Pride FC 확장팩 PS5 12월 11일…20명 선수·부상 누적 토너먼트",
+          "url": "https://blog.playstation.com/2026/12/02/ufc-6-pride-fc-expansion-gameplay-details-revealed-out-december-11/",
+          "source": "PlayStation Blog / EA Sports UFC 6 개발팀 12월 2일 공식 설명",
+          "articleDate": "2026-12-02",
+          "blurb": "EA Sports UFC 6 개발팀은 PS5용 Pride FC Expansion을 2026년 12월 11일 선보이며, Pride 선수 20명과 로프 링·별도 규칙·Grand Prix를 추가한다고 공식 안내했다. 첫 라운드 10분과 이후 5분, 소극적 경기의 경고 카드 및 코너를 활용한 압박이 기존 옥타곤과 다른 판단을 만들고, 10경기 토너먼트에서는 체력·스태미나·부상이 다음 경기까지 이어진다. 본편 소유자는 출시일부터 메뉴에서 Pride 경기를 체험할 수 있지만 전체 접근은 해당 에디션·추가 번들·Expansion Pass·단품 확장팩 중 권한이 필요해 전부 무료 업데이트로 설명하지 않았다."
+        }
+      ]
+    },
     {
       "date": "2026-12-03",
       "lede": "Xbox의 제작·테스트 절차 간소화와 Roblox 브라우저 베타, Meta의 장기 구매 최적화가 개발과 이용자 유입의 접점을 바꾸고 있다. 스마일게이트의 추가 AAA 계약과 씰 온라인 중국 판호를 살피고, 아이언맨 공개·팬저 드래군 출시일·왈츠와 잼의 PS5 일정 및 아주르 프로밀리아의 첫 주 반응과 패치를 구분해 정리했다.",
