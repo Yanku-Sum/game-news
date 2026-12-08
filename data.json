@@ -6302,9 +6302,122 @@
       "type": "업데이트",
       "url": "https://blog.playstation.com/2026/12/04/marvels-wolverine-december-update-out-today-brings-expanded-combat-options-permadeath-mode-and-more/",
       "source": "Insomniac Games PlayStation Blog 2026년 12월 4일 당일 배포 발표 / 영구 사망·Nightmare Trials·전투·편의 개선"
+    },
+    {
+      "date": "2027-01-21",
+      "title": "Starfinder: Afterlight (PC Steam)",
+      "type": "얼리엑세스",
+      "url": "https://store.steampowered.com/app/3245640/Starfinder_Afterlight/",
+      "source": "Epictellers Entertainment Steam 상점 및 Gematsu 2026년 12월 7일 발표: 2027년 1월 21일 앞서 해보기, 첫 번째 막 공개"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Valor Mortis New Game+ Update",
+      "type": "업데이트",
+      "url": "https://www.gematsu.com/2026/12/valor-mortis-new-game-update-launches-december-10",
+      "source": "Lyrical Games·One More Level 발표를 인용한 Gematsu 2026년 12월 7일 기사: PC·PS5·Xbox Series 무료 업데이트 12월 10일"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Duskfade Coliseum DLC (PC)",
+      "type": "업데이트",
+      "url": "https://steamcommunity.com/games/2542020/announcements/detail/687524138834724859",
+      "source": "공식 Steam 2026년 12월 7일 12:05 UTC 배포 공지 / Gematsu 대조; 콘솔은 추후 제공으로 정확한 날짜 미공개"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "The First Descendant Colosseum-A",
+      "type": "업데이트",
+      "url": "https://tfd.nexon.com/en/news/3598247",
+      "source": "넥슨 공식 2026년 12월 7일 개발자 안내: 12월 10일 목요일 적용 예정 / 게임메카 대조"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Hell Let Loose: Vietnam Update 2.0",
+      "type": "업데이트",
+      "url": "https://steamcommunity.com/games/3079210/announcements/detail/695405438183671806",
+      "source": "공식 Steam Update 2.0 Full Changelog Live Now: 2026년 12월 7일 11:11 UTC / 게임메카 12월 8일 기사 대조"
     }
   ],
   "entries": [
+    {
+      "date": "2026-12-08",
+      "lede": "지역 결제 확대와 개발사 인수, 아동 보호 조치에서 게임 유통·제작·운영의 변화를 살폈다. 신작은 스타파인더의 앞서 해보기 범위를 확인하고, 기존 게임의 무료 DLC·반복 플레이·경쟁 콘텐츠를 실제 적용일과 예정일로 나눠 정리했다.",
+      "industry": [
+        {
+          "title": "영국 정부, 유료 확률형 아이템의 아동 보호 강화 요구…업계 실행 계획 추진",
+          "url": "https://www.gov.uk/government/news/government-steps-up-industry-pressure-on-loot-box-protections",
+          "source": "영국 정부 DCMS 12월 4일 공식 발표 / PocketGamer.biz 12월 7일 보도 대조",
+          "articleDate": "2026-12-04",
+          "blurb": "영국 정부는 12월 4일 유료 루트박스의 아동 접근을 보호자 동의와 연결하기 위해 연령 확인·위험 인식·명확한 정보 제공·이행 점검을 강화하는 업계 실행 계획을 제시했고 Ukie가 추진을 이끌기로 했다. 부모 2,300명 이상과 아동 약 2,500명을 대상으로 한 독립 연구에서는 응답 아동의 45%가 루트박스에 돈을 썼고 부모 약 3분의 1은 기본적인 이해가 부족한 것으로 나타났다. 이는 새 금지법의 즉시 시행 발표가 아니며, 운영사는 구매 화면의 설명과 보호자 승인 절차를 개선하고 실제 보호 기능의 사용 여부까지 점검해야 한다는 요구로 읽힌다."
+        },
+        {
+          "title": "EA App, Coda 통해 9개 시장에 현지 결제 25종 확대…PC 구매 접근성 보완",
+          "url": "https://www.coda.co/press/coda-enables-local-payments-for-ea-app-2/",
+          "source": "Coda 12월 3일 공식 발표 / PocketGamer.biz 12월 7일 보도 대조",
+          "articleDate": "2026-12-03",
+          "blurb": "Coda는 12월 3일 EA App의 PC 게임 구매에 현지 결제 수단 25종을 연결해 인도·인도네시아·태국·홍콩 등 9개 시장에서 현지 통화로 결제할 수 있도록 했다고 발표했다. 인도 UPI, 인도네시아 QRIS·OVO, 태국 PromptPay·TrueMoney 등이 포함되며 Codapay 단일 연동과 판매 책임 주체로서의 세금·청구 처리도 설명했다. 국제 카드 중심 구매에서 생기는 결제 장벽을 낮추는 유통 변화지만 한국이 대상 시장에 포함된 것은 아니며, 수수료·전환율·매출 증가 수치는 공개되지 않아 실제 수익 효과는 따로 확인해야 한다."
+        },
+        {
+          "title": "Cognition의 Talofa Games 인수 보도…Jenny Xu가 게임용 Devin 개발 이끈다",
+          "url": "https://www.pocketgamer.biz/cognition-acquires-talofa-games-with-expansion-into-games-industry/",
+          "source": "PocketGamer.biz 12월 7일 보도 / 회사 발표·Jenny Xu 발언 인용",
+          "articleDate": "2026-12-07",
+          "blurb": "PocketGamer.biz는 12월 7일 AI 개발 도구 업체 Cognition이 피트니스 모바일 게임 개발사 Talofa Games를 인수했다고 보도했으며 기사 내 거래일은 12월 3일로 기재됐다. Monster Walk와 Run Legends를 만든 Talofa의 창업자 Jenny Xu는 게임용 Devin 개발을 이끌 예정이고 인수 금액은 공개되지 않았다. 게임 제작 경험을 개발 도구 사업에 결합하는 조직 변화로 볼 수 있지만 회사가 제시한 제작 자동화 구상은 독립적으로 검증된 생산성 성과와 구분해야 하며, 기존 게임의 운영·고용 조건까지 바뀐다고 단정할 근거는 제시되지 않았다."
+        },
+        {
+          "title": "PS Store 11월 다운로드, 미국·캐나다와 유럽 PS5 모두 GTA VI 1위",
+          "url": "https://blog.playstation.com/2026/12/07/playstation-store-november-2026s-top-downloads/",
+          "source": "PlayStation Blog 12월 7일 공식 지역별 다운로드 차트",
+          "articleDate": "2026-12-07",
+          "blurb": "소니가 12월 7일 공개한 PlayStation Store의 2026년 11월 차트에서 GTA VI가 미국·캐나다와 유럽의 PS5 다운로드 1위를 차지했다. 미국·캐나다에서는 Call of Duty: Modern Warfare 4와 EA Sports FC 27이 뒤를 이었고 유럽에서는 두 작품의 순서가 바뀌었으며, 무료 게임 부문은 각각 Warzone과 Fortnite가 선두였다. 연말 판매 경쟁과 지역별 이용자 유입의 차이를 보여주는 자료지만 다운로드 수 자체는 공개되지 않았고 PS5 업그레이드도 집계에서 제외되므로, 전체 플랫폼의 매출 순위나 세계 시장 점유율로 확대 해석할 수 없다."
+        },
+        {
+          "title": "라이엇·포티셰, 24분 발로란트 애니메이션을 2027년 1월 공개 예고",
+          "url": "https://www.gamemeca.com/view.php?gid=1785054",
+          "source": "게임메카 12월 8일 보도 / 라이엇 게임즈 애니메이션 발표",
+          "articleDate": "2026-12-08",
+          "blurb": "라이엇 게임즈는 아케인을 제작한 포티셰와 함께 만든 24분 분량의 발로란트 단편 애니메이션을 2027년 1월 공개한다고 밝혔고 게임메카가 12월 8일 이를 전했다. 먼저 공개된 티저에는 페이드가 등장하며 전체 예고편은 12월 10일 공개 예정이지만 작품 제목·구체적인 줄거리·시청 플랫폼은 아직 공개되지 않았다. 경쟁 슈팅의 캐릭터를 서사 영상으로 확장해 기존 이용자의 관심을 이어 가고 게임 밖 접점을 늘리는 IP 전략이며, 장편 영화나 새 게임 출시 발표와는 구분해야 하고 실제 이용자 유입 성과도 미확인이다."
+        }
+      ],
+      "games": [
+        {
+          "title": "스타파인더: 애프터라이트, 2027년 1월 21일 PC 앞서 해보기…첫 막부터 공개",
+          "url": "https://www.gematsu.com/2026/12/starfinder-afterlight-launches-in-early-access-on-january-21-2027",
+          "source": "Gematsu 12월 7일 발표 보도 / Epictellers Entertainment Steam 상점 날짜 대조",
+          "articleDate": "2026-12-07",
+          "blurb": "Epictellers Entertainment는 Paizo의 과학 판타지 테이블톱 IP를 바탕으로 한 턴제 파티 RPG Starfinder: Afterlight를 2027년 1월 21일 PC Steam 앞서 해보기로 출시한다. Pact Worlds에서 동료·세력과 관계를 맺고 선택의 결과를 감당하며, 한 턴 세 행동을 사용하는 Starfinder 2판 규칙을 전투에 적용하고 초기판은 개발사 추산 약 10시간의 첫 번째 막을 담는다. 약 1년의 앞서 해보기 동안 클래스·종족 등을 추가하고 정식판에서 2·3막을 완성한다는 계획이므로, 구매자는 완결된 전체 캠페인이 아닌 초기 공개 범위와 변경 가능성을 기준으로 참여를 판단해야 한다."
+        },
+        {
+          "title": "발로르 모티스, 12월 10일 무료 New Game+…능력 유지와 여섯 단계 반복 도전",
+          "url": "https://www.gematsu.com/2026/12/valor-mortis-new-game-update-launches-december-10",
+          "source": "Gematsu 12월 7일 / Lyrical Games·One More Level 공식 업데이트 발표 인용",
+          "articleDate": "2026-12-07",
+          "blurb": "Lyrical Games와 One More Level은 PC·PS5·Xbox Series의 1인칭 소울라이크 Valor Mortis에 2026년 12월 10일 첫 주요 무료 업데이트를 배포한다고 발표했다. 최종 보스를 쓰러뜨린 뒤 Lantern과 상호작용해 New Game+를 시작하면 전리품·무기·Nephtoglobin 능력을 유지한 채 강화된 적을 상대하며 NG+1부터 6까지 도전하고, 편의 개선과 커뮤니티 제보 오류 수정도 함께 들어간다. 완성한 전투 조합을 더 높은 위험에서 시험할 수 있지만 새 회차를 시작하면 스토리 진행 초기화를 되돌릴 수 없다는 조건을 확인한 뒤 선택해야 한다."
+        },
+        {
+          "title": "더스크페이드 무료 Coliseum DLC, PC 배포…전투·플랫폼 도전과 보스 재대결",
+          "url": "https://steamcommunity.com/games/2542020/announcements/detail/687524138834724859",
+          "source": "Weird Beluga Studio·Fireshine Games 공식 Steam 12월 7일 공지 / Gematsu 대조",
+          "articleDate": "2026-12-07",
+          "blurb": "Weird Beluga Studio와 Fireshine Games는 3D 액션 어드벤처 Duskfade의 무료 Coliseum DLC를 2026년 12월 7일 PC에 배포하고 PS5·Xbox Series·Switch 2판은 추후 제공한다고 알렸다. 전투 도전 9개·플랫폼 도전 9개·고양이 잡기 도전과 기존 보스 8종의 강화 재대결·새 보스 4종을 더하며, 숨겨진 Battle Tickets로 개별 도전을 열고 본편 완료자는 Golden Ticket으로 전체를 해금한다. 연습 구역·적 공격 끊기·사진 모드 등도 함께 제공돼 탐험과 전투 숙련을 다시 시험할 수 있지만, 콘솔판의 정확한 적용일은 공개되지 않아 PC 배포일을 그대로 적용하지 않았다."
+        },
+        {
+          "title": "퍼스트 디센던트 콜로세움-A, 12월 10일 예정…고정 빌드로 겨루는 3대3",
+          "url": "https://www.gamemeca.com/view.php?gid=1785057",
+          "source": "게임메카 12월 8일 / 넥슨 공식 12월 7일 콜로세움-A 개발자 안내 대조",
+          "articleDate": "2026-12-08",
+          "blurb": "넥슨·넥슨게임즈는 PC·PlayStation·Xbox로 서비스하는 3인칭 루트슈터 The First Descendant에 2026년 12월 10일 콜로세움-A를 적용할 예정이라고 안내했다. 두 진영이 각각 PvE 전투로 Tactical Points를 모아 Energy Amplifiers를 가동하고 상대에게 Disruptors를 보내며, 중앙 장치를 확보하면 직접 거신으로 변해 적 진영을 침공하는 3대3 경쟁 구조다. 개인 육성 장비 대신 지정된 Rotational Build를 사용하고 최대 세 명의 파티가 같은 팀에 들어가므로 장비 격차보다 역할 분담·침공 시점 판단이 중요해지지만, 공개된 내용은 적용 전 안내로 실제 균형과 매칭 품질은 확인이 필요하다."
+        },
+        {
+          "title": "헬 렛 루즈: 베트남 2.0 적용…케산 전장·우기 변화·부상자 구조 개선",
+          "url": "https://www.gamemeca.com/view.php?gid=1785049",
+          "source": "게임메카 12월 8일 / Expression Games·Team17 공식 Steam 12월 7일 2.0 배포 공지 대조",
+          "articleDate": "2026-12-08",
+          "blurb": "Expression Games와 Team17은 PC·PS5·Xbox Series용 전쟁 FPS Hell Let Loose: Vietnam에 2026년 12월 7일 2.0 업데이트를 배포했고 게임메카가 8일 새 콘텐츠를 전했다. 케산 전장과 우기에 따른 시청각 조건 변화, ANZAC 병력·신규 무기 7종을 더하고 의무병이 아군을 끌면서 소생시키거나 모든 병과가 이동·탑승 중 붕대를 쓰는 구조 개선을 담았다. PC·콘솔의 Party Chat과 Quick Deploy는 친구와 부대에 합류하는 부담을 줄이는 장치이며, 전장 확장만큼 엄폐·구조와 의사소통의 선택이 중요해지지만 실제 매칭 안정성까지 확인된 것은 아니다."
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "lede": "콘솔 이식 기술의 재단 이관, 퍼즐 스튜디오 투자와 방송 플랫폼의 새 사업 계획을 살피고 파산 보도는 확정된 지원 종료와 구분했다. 주말 신작·업데이트에서는 리그리닝 조기 출시와 쁘띠플래닛의 글로벌 서비스를 확인하고, 팰월드·울버린의 새 플레이 선택지와 키타리아 후속작 일정을 정리했다.",
